@@ -295,7 +295,7 @@ group :web_socket, :manageiq_default do
 end
 
 group :appliance, :optional => true do
-  gem "manageiq-appliance_console",     "~>13.0", ">=13.0.1", :require => false
+  gem "manageiq-appliance_console",     :git => "https://github.com/agrare/manageiq-appliance_console", :branch => "update_messaging_configuration_kafka_4_4_0"
 end
 
 ### Development and test gems are excluded from appliance and container builds to reduce size and license issues
